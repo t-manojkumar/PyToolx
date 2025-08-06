@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+venv/
+
+# PyInstaller files
+/build/
+/dist/
+*.spec
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE-specific files
+.vscode/
+.idea/

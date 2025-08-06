@@ -1,0 +1,9 @@
+[
+  {
+    "id": "check_metadata",
+    "name": "Image Metadata",
+    "description": "Checks EXIF data for an image file.",
+    "script_file": "check_metadata.py",
+    "icon": "path/to/icon.png"
+  }
+]
